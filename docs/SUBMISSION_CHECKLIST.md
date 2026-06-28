@@ -1,6 +1,7 @@
 # Submission Checklist
 
-- Final CSV: `submission/team_redrob_submission.csv`
+- Platform upload file: `submission/team_redrob_submission.xlsx`
+- CSV mirror: `submission/team_redrob_submission.csv`
 - Ranker: `rank.py`
 - Validator: `validate_submission.py`
 - Requirements: `requirements.txt`

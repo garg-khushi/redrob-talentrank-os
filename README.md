@@ -21,7 +21,8 @@ TalentRank OS ranks candidates by proven role fit instead of raw keyword overlap
 ├── rank.py                                  # Deterministic ranking engine
 ├── validate_submission.py                   # CSV structure validator
 ├── requirements.txt                         # No third-party dependencies
-├── submission/team_redrob_submission.csv    # Final 100-row submission
+├── submission/team_redrob_submission.xlsx   # Platform upload file
+├── submission/team_redrob_submission.csv    # CSV mirror of final ranked output
 ├── assets/talentrank_full_pipeline.png      # Architecture diagram
 ├── docs/TalentRank_OS_Submission.pptx       # Pitch deck
 ├── docs/METHODOLOGY.md                      # Ranking design notes
@@ -56,8 +57,9 @@ The submitted CSV follows the challenge format exactly:
 candidate_id,rank,score,reasoning
 ```
 
-Current validated artifact:
+Current validated artifacts:
 
+- `submission/team_redrob_submission.xlsx`
 - `submission/team_redrob_submission.csv`
 - exactly 100 candidates
 - ranks 1 through 100
@@ -93,4 +95,3 @@ Submission is valid.
 ## Runtime
 
 The ranker is designed for large JSONL pools and keeps only the top 100 candidates in memory with a heap. On the provided 100,000-candidate pool, the approach completed locally on CPU in roughly 20-22 seconds using the Python standard library only.
-
